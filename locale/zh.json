@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Xing-Video2.1 视频生成",
+    "description": "通过天翼 API 调用 Xing-Video2.1 模型生成视频，支持文生视频和图生视频。",
+    "detail": "docs/DETAIL.md"
+  }
+}
