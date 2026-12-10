@@ -1,0 +1,9 @@
+- insert:
+    - id: xing-video-provider
+      name: '@local/xing-video-provider'
+      config:
+        baseURL: https://api-maas.teleai.com.cn
+        modelId: Xing-Video2.1
+        submitPath: /aipaas/mllm/v1/xingchenVideoGen/video-synthesis
+        taskPath: /v1/tasks/
+        filePrefix: https://api-maas.teleai.com.cn/aipaas-file/lm/
