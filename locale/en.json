@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Xing-Video2.1 Video Generation",
+    "description": "Generates videos using the Xing-Video2.1 model via Tianyi API. Text-to-video and image-to-video through an async task API.",
+    "detail": "docs/DETAIL.md"
+  }
+}
